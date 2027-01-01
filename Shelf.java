@@ -32,8 +32,13 @@ public class Shelf {
         addPdf("Algebra.pdf");
         listPdfs();
         java.util.Scanner input = new java.util.Scanner(System.in);
-        System.out.print("Search: ");
-        String word = input.nextLine();
-        searchPdf(word);
+        while (true) {
+    System.out.print("Search (or exit): ");
+    String word = input.nextLine();
+    if (word.equalsIgnoreCase("exit")) {
+        break;
+    }
+    searchPdf(word);
+}
     }
 }
